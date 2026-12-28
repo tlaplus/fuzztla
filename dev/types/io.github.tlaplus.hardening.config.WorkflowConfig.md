@@ -1,6 +1,6 @@
 # `WorkflowConfig`
 
-`io.github.tlaplus.hardening.config` · record · config · key · [source](https://github.com/tlaplus/model-checker-hardening/blob/07d5ed98ce30f50929c0355ac5c593e8e90fcaad/src/main/java/io/github/tlaplus/hardening/config/WorkflowConfig.java#L27) · module [config](../modules/config.md)
+`io.github.tlaplus.hardening.config` · record · config · key · [source](https://github.com/tlaplus/model-checker-hardening/blob/76d933b9a4255219806912091c48db5494673d59/src/main/java/io/github/tlaplus/hardening/config/WorkflowConfig.java#L27) · module [config](../modules/config.md)
 
 Global and per-stage limits for the implemented fuzzing workflow.
 

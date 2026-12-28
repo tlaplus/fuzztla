@@ -1,6 +1,6 @@
 # `BuilderArrays`
 
-`io.github.tlaplus.hardening.gen.ir` · class · other · [source](https://github.com/tlaplus/model-checker-hardening/blob/07d5ed98ce30f50929c0355ac5c593e8e90fcaad/src/main/java/io/github/tlaplus/hardening/gen/ir/BuilderArrays.java#L10) · module [gen](../modules/gen.md)
+`io.github.tlaplus.hardening.gen.ir` · class · other · [source](https://github.com/tlaplus/model-checker-hardening/blob/76d933b9a4255219806912091c48db5494673d59/src/main/java/io/github/tlaplus/hardening/gen/ir/BuilderArrays.java#L10) · module [gen](../modules/gen.md)
 
 Array conversions for the builder's generic varargs APIs.
 
