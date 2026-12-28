@@ -1,6 +1,6 @@
 # `OneShotTool`
 
-`io.github.tlaplus.hardening.workflow.worker` · class · other · [source](https://github.com/tlaplus/model-checker-hardening/blob/dcc9adbfc2b29a142dac520571334048e34c385c/src/main/java/io/github/tlaplus/hardening/workflow/worker/OneShotTool.java#L12) · module [workflow](../modules/workflow.md)
+`io.github.tlaplus.hardening.workflow.worker` · class · other · [source](https://github.com/tlaplus/model-checker-hardening/blob/49d2d9b0330e51e6b26ad4d96879eb915213d51a/src/main/java/io/github/tlaplus/hardening/workflow/worker/OneShotTool.java#L12) · module [workflow](../modules/workflow.md)
 
 A finite CLI invocation, unlike protocol workers which serve a sequence of per-input requests.
 
