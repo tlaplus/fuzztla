@@ -1,6 +1,6 @@
 # `CorpusRunStatisticsCodec`
 
-`io.github.tlaplus.hardening.corpus` · class · other · [source](https://github.com/tlaplus/model-checker-hardening/blob/76d933b9a4255219806912091c48db5494673d59/src/main/java/io/github/tlaplus/hardening/corpus/CorpusRunStatisticsCodec.java#L12) · module [corpus](../modules/corpus.md)
+`io.github.tlaplus.hardening.corpus` · class · other · [source](https://github.com/tlaplus/model-checker-hardening/blob/dcc9adbfc2b29a142dac520571334048e34c385c/src/main/java/io/github/tlaplus/hardening/corpus/CorpusRunStatisticsCodec.java#L12) · module [corpus](../modules/corpus.md)
 
 Encodes and decodes the aggregate workflow-statistics CBOR document.
 
