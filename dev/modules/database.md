@@ -40,4 +40,4 @@ classDiagram
 
 ## Decisions
 
-- [ADR 0009: Corpus database](https://github.com/tlaplus/model-checker-hardening/blob/cbbb3606c0a374b9a14850a7585b0513f6be1612/docs/decisions/0009-corpus-database.md)
+- [ADR 0009: Corpus database](https://github.com/tlaplus/model-checker-hardening/blob/07d5ed98ce30f50929c0355ac5c593e8e90fcaad/docs/decisions/0009-corpus-database.md)
