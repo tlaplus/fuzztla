@@ -11,7 +11,7 @@ by the `[generic]` table of `config.toml`.
 
 ## 1. Building a checker
 
-The repository builds seven checkers at pinned revisions:
+The repository builds eight checkers at pinned revisions:
 
 | checker | target | submodule | override | needs |
 | --- | --- | --- | --- | --- |
@@ -22,6 +22,7 @@ The repository builds seven checkers at pinned revisions:
 | [tlx](https://github.com/tlaplus-x/tlx), in Rust | `make tlx-build` | `checkers/tlx` | `TLX_REV` | cargo and a C compiler |
 | [ttla](https://github.com/voiys/tiger-tla), in Zig | `make ttla-build` | `checkers/ttla` | `TTLA_REV` | Zig 0.17.1 |
 | [IronTLA](https://github.com/miolini/irontla), in LLVM IR | `make irontla-build` | `checkers/irontla` | `IRONTLA_REV` | LLVM 18 or later with lld |
+| [sTLA+](https://github.com/vjeux/stlaplus), in Java and Blood | `make stla-build` | `checkers/stla` | `STLA_REV` | Blood 0.0.22, Clang 23, and 40 GB of memory or swap |
 
 Each checker is pinned as a git submodule under `checkers/<checker>` (`.gitmodules`),
 which Dependabot tracks (`.github/dependabot.yml`); a normal checkout does not clone the
@@ -64,6 +65,7 @@ A file with a `[generic]` table describes the checker. The repository ships thes
 | `generic/tlx.toml` | tlx with TLC, in `-tlc` mode with one worker |
 | `generic/ttla.toml` | ttla with TLC |
 | `generic/irontla.toml` | IronTLA with TLC, in its interpreter |
+| `generic/stla.toml` | sTLA+ with TLC |
 
 Name one at `init`:
 

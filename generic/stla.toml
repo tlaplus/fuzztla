@@ -1,0 +1,19 @@
+# sTLA+, compared with TLC as the generic checker (ADR 0033). Build it, then name this file at
+# init:
+#
+#   make stla-build
+#   ./bin/fuzztla init --how=pbt --corpus corpus-stla --generic generic/stla.toml
+#
+# sTLA+ is the TLA+ tools as a native program. Its first argument names the tool, and `tlc` takes
+# TLC's command line and configuration file and follows its exit statuses and output, so the
+# template keeps the defaults of errors, fairness, apalache and properties.
+#
+# init copies the executable and its VERSION, which records the revision, into the corpus's
+# tools/. Both are relative to this file; the submodule checkers/stla pins the revision.
+
+[generic]
+name = "sTLA+"
+compatibility = "tlc"
+executable = "../target/checkers/stla/stla"
+files = ["../target/checkers/stla/VERSION"]
+arguments = ["tlc", "-workers", "1", "-deadlock", "-config", "{config}", "{module}"]

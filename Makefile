@@ -2,6 +2,7 @@ MVN ?= mvn
 ARGS ?=
 TLAPM ?= tlapm
 ZIG ?= zig
+BLOOD ?= blood
 COMMUNITY_MODULES_REPO ?= https://github.com/tlaplus/CommunityModules
 COMMUNITY_MODULES_DIR ?= libraries/community-modules
 ATLAS_OUTPUT ?= target/architecture
@@ -24,6 +25,7 @@ IRONTLA_LD_LLD ?= $(abspath $(IRONTLA_LLVM_BIN))/ld.lld
 
 .PHONY: compile test package verify run clean proofs community-modules tlc-build apalache-release \
 	manyan-build tla-rs-build everystate-build tlx-build ttla-build irontla-build warpspec-build \
+	stla-build \
 	architecture user-manual
 
 compile:
@@ -216,3 +218,12 @@ warpspec-build:
 	$(call checkout-checker,warpspec,$(WARPSPEC_REPO),$(WARPSPEC_REV)) \
 	$(RUST_CHECKER_BUILD) -p warpspec; \
 	$(call stage-checker,warpspec,$$src/target/release/warpspec)
+
+# Builds sTLA+ at checkers/stla (or STLA_REV) from a clone in $(CHECKERS_DIR)/stla-src, and stages
+# it in $(CHECKERS_DIR)/stla/, for the generic checker (ADR 0033). A plain build: no link-time
+# optimization, and no profile. Needs git, Blood 0.0.22, Clang 23 and about 40 GB of memory or swap.
+stla-build:
+	@set -eu; \
+	$(call checkout-checker,stla,$(STLA_REPO),$(STLA_REV)) \
+	(cd $$src && $(BLOOD) build -o stla); \
+	$(call stage-checker,stla,$$src/stla)
