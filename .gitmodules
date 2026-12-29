@@ -26,3 +26,7 @@
 	path = checkers/irontla
 	url = https://github.com/miolini/irontla.git
 	branch = main
+[submodule "checkers/stla"]
+	path = checkers/stla
+	url = https://github.com/vjeux/stlaplus.git
+	branch = main
